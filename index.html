@@ -387,7 +387,7 @@ const JOURNAL = [
   $('iAct').innerHTML=p.url?`<a class="btn" href="${esc(p.url)}">Open story</a>`:'';
  }
  $('tracks').addEventListener('click',e=>{const b=e.target.closest('button.clip');if(b)select(+b.dataset.i);});
- select(Math.max(0,PROJECTS.findIndex(p=>p.url==='/work/brand-moments/')));
+ select(Math.max(0,PROJECTS.findIndex(p=>p.url==='/work/adobe-max/')));
 
  /* phone list */
  $('mlist').innerHTML=CHAPTERS.map(c=>`<h3 class="serif">${esc(c.title)} <span class="eb">${esc(c.years)}</span></h3>`+
